@@ -1,0 +1,30 @@
+# Terraform files
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+*.tmp
+
+# Terraform directory
+.terraform/
+
+# Terraform lock file
+.lock.hcl
+.terraform.lock.hcl
+
+# Ignore private keys and certificates
+*.pem
+*.crt
+*.key
+
+# Ignore deployment script configuration
+deploy-config.env
+
+# Ignore any local configuration files
+local.tf
+local.tfvars
+
+# Ignore any backup files
+*~
+#*#
+.bak
